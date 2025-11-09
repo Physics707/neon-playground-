@@ -1,0 +1,23 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Неоновый контур для активных элементов */
+.neon-btn {
+  @apply border border-cyan-300/40 bg-panel/60 text-white rounded-md px-3 py-2 transition
+    shadow-neon hover:shadow-neon focus:shadow-neon outline-none;
+}
+
+.neon-input {
+  @apply w-full bg-panel/70 text-white border border-cyan-400/30 rounded-md p-2
+    focus:border-cyan-300 focus:ring-0 shadow-inner;
+}
+
+/* Тонкий кастом скролл */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: #22d3ee33 #0f172a;
+}
+::-webkit-scrollbar { height: 8px; width: 8px; }
+::-webkit-scrollbar-thumb { background: #22d3ee55; border-radius: 8px; }
+::-webkit-scrollbar-track { background: #0f172a; }
