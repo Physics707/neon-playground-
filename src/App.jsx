@@ -10,8 +10,9 @@ const DEFAULTS = {
 <h1>Physics Teacher Kungozin Daulet ✨</h1>
 <p>Измени код и нажми <b>Run</b>.</p>`,
   css: `/* CSS */
-body { font-family: system-ui, ui-sans-serif; padding: 16px; }
+body { font-family: system-ui, ui-sans-serif; padding: 16px;  color: white;}
 h1 { color: #22d3ee; text-shadow: 0 0 18px #22d3ee90; }`,
+     
   js: `// JavaScript
 const el = document.createElement('div');
 el.textContent = 'JS подключен!';
